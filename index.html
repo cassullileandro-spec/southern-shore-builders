@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Southern Shore Builders | Interior Finish Specialists</title>
+  <meta name="description" content="From vision to reality, built with excellence and safety. Southern Shore Builders delivers commercial and residential construction, carpentry and remodeling with over 15 years of experience.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ============ HERO SHELL (nav + hero num container flutuante) ============ -->
+  <div class="shell">
+    <section class="hero" id="top">
+      <div class="hero__media">
+        <img class="cover" src="assets/img/hero.jpg" alt="Remodeled white kitchen with granite countertops delivered by Southern Shore Builders">
+      </div>
+      <div class="hero__scrim" aria-hidden="true"></div>
+
+      <header class="nav-bar" id="navBar">
+        <a href="#top" class="logo" aria-label="Southern Shore Builders">
+          <img class="logo__img" src="assets/logo-color-dark.svg" alt="Southern Shore Builders">
+        </a>
+        <nav class="nav" id="nav">
+          <a href="#top" class="nav__link is-active">Home</a>
+          <a href="#about" class="nav__link">About us</a>
+          <a href="#services" class="nav__link">Services</a>
+          <a href="#projects" class="nav__link">Projects</a>
+          <a href="#reviews" class="nav__link">Reviews</a>
+          <a href="#contact" class="nav__link">Consultation</a>
+        </nav>
+        <a href="#contact" class="btn btn--accent nav-bar__cta">Get Started</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </header>
+
+      <div class="hero__content">
+        <div class="hero__left">
+          <h1 class="hero__title">From Vision to Reality, <br>Built with Excellence <br>and Safety.</h1>
+          <a href="#projects" class="btn btn--play">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            See Our Work
+          </a>
+        </div>
+        <div class="hero__cards">
+          <a href="#projects" class="glass-card glass-card--stat">
+            <div>
+              <strong>Hundreds of Projects</strong>
+              <span>Delivered with excellence and quality</span>
+            </div>
+            <svg class="glass-card__arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="#services" class="glass-card glass-card--feature">
+            <div class="glass-card__media"><img class="cover" src="assets/img/cafe.jpg" alt="Commercial interior finish work"></div>
+            <div>
+              <strong>Commercial Carpentry</strong>
+              <span>Explore our specialized interior finish work</span>
+            </div>
+            <svg class="glass-card__arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ============ INTRO: galeria + stats ============ -->
+  <section class="intro">
+    <div class="container intro__grid">
+      <div class="intro__gallery" data-reveal>
+        <div class="intro__thumbs" id="introThumbs">
+          <div class="intro__thumb"><img class="cover" src="assets/img/framing.jpg" alt="Structural framing phase of a residential project"></div>
+          <div class="intro__thumb"><img class="cover" src="assets/img/countertop-install.jpg" alt="Countertop installation in a custom kitchen"></div>
+          <div class="intro__thumb"><img class="cover" src="assets/img/kitchen-gray.jpg" alt="Finished kitchen remodel with custom cabinetry"></div>
+        </div>
+        <div class="intro__slider-row">
+          <span class="intro__counter"><span id="introIndex">01</span> / <span id="introTotal">03</span></span>
+          <div class="intro__progress"><span id="introProgress"></span></div>
+          <div class="intro__arrows">
+            <button class="icon-btn" id="introPrev" aria-label="Previous photo">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button class="icon-btn" id="introNext" aria-label="Next photo">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+        </div>
+        <h2 class="intro__title">Interior Finish Specialists: Craft in Every Detail</h2>
+        <p class="intro__text">From fundamental construction to aesthetic details and complex system installations, our carpentry weaves quality materials and precise workmanship into spaces made to last.</p>
+      </div>
+      <div class="intro__stats-card" data-reveal style="--reveal-delay:.15s">
+        <div class="intro__stats-media"><img class="cover" src="assets/img/bathroom.jpg" alt="Spa-style bathroom renovation delivered by Southern Shore Builders"></div>
+        <div class="intro__stats">
+          <div class="stat">
+            <strong>15+</strong>
+            <span>Years of Experience</span>
+          </div>
+          <div class="stat">
+            <strong>100s</strong>
+            <span>Projects Finished</span>
+          </div>
+          <div class="stat">
+            <strong>48h</strong>
+            <span>Response Time</span>
+          </div>
+        </div>
+        <div class="intro__review-row">
+          <span class="rating-chip">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 7 7 .5-5.4 4.7 1.7 7L12 17.5 5.7 21.2l1.7-7L2 9.5 9 9l3-7Z"/></svg>
+            Licensed &amp; Insured
+          </span>
+          <a href="#reviews" class="btn btn--outline">See Reviews</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERTISE / SERVICES ============ -->
+  <section class="expertise" id="services">
+    <div class="container expertise__grid">
+      <figure class="expertise__media" data-reveal>
+        <div class="expertise__ph"><img class="cover" src="assets/img/lounge.jpg" alt="Commercial lounge renovation with custom wood ceiling and fireplace"></div>
+        <figcaption class="expertise__caption">
+          <span>Timeless carpentry that elevates every space it touches.</span>
+          <strong>05 &middot; Commercial Renovation</strong>
+        </figcaption>
+      </figure>
+      <div class="expertise__body" data-reveal style="--reveal-delay:.12s">
+        <span class="eyebrow">Our Services</span>
+        <h2 class="section-title">Expertise in all aspects of construction and remodeling.</h2>
+        <p class="expertise__lead">Rooted in craft, our work blends solid materials and precise finishes to form spaces that endure, for both commercial and residential clients.</p>
+        <ol class="expertise__list">
+          <li><a href="#projects"><span>01</span> Interior Carpentry</a></li>
+          <li><a href="#projects"><span>02</span> Kitchen Remodeling</a></li>
+          <li><a href="#projects"><span>03</span> Bathroom Renovation</a></li>
+          <li><a href="#projects" class="is-highlight"><span>04</span> Commercial Renovation
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SEGMENTOS (faixa de marcas do print) ============ -->
+  <section class="segments" aria-label="Segments we serve">
+    <div class="segments__track" data-reveal-stagger>
+      <span class="segments__item" data-reveal>Hotels</span>
+      <span class="segments__item" data-reveal>Hospitals</span>
+      <span class="segments__item" data-reveal>Condominiums</span>
+      <span class="segments__item" data-reveal>Restaurants</span>
+      <span class="segments__item" data-reveal>Offices</span>
+      <span class="segments__item" data-reveal>Residences</span>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <div class="projects__head">
+        <div data-reveal>
+          <span class="eyebrow">Our Projects</span>
+          <h2 class="section-title">Dive into our projects: quality in every detail.</h2>
+        </div>
+        <p class="projects__blurb" data-reveal style="--reveal-delay:.12s">Experience the diversity of our work through a collection that embodies quality craftsmanship, careful planning and client-centered service.</p>
+      </div>
+
+      <div class="projects__filters" id="projectFilters" role="tablist" aria-label="Project categories" data-reveal>
+        <button class="filter is-active" data-filter="all">All</button>
+        <button class="filter" data-filter="carpentry">Carpentry</button>
+        <button class="filter" data-filter="kitchen">Kitchen</button>
+        <button class="filter" data-filter="bathroom">Bathroom</button>
+        <button class="filter" data-filter="commercial">Commercial</button>
+        <button class="filter" data-filter="residential">Residential</button>
+      </div>
+
+      <div class="projects__grid" id="projectsGrid" data-reveal-stagger>
+        <article class="project-card" data-reveal data-category="carpentry residential">
+          <div class="project-card__head">
+            <div>
+              <h3>Custom Millwork Home</h3>
+              <span>Interior Carpentry</span>
+            </div>
+            <span class="project-card__arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </div>
+          <div class="project-card__media"><img class="cover" src="assets/img/millwork.jpg" alt="Custom wood millwork interior with built-in shelving"></div>
+        </article>
+
+        <article class="project-card" data-reveal data-category="kitchen residential">
+          <div class="project-card__head">
+            <div>
+              <h3>Fresh Start Kitchen</h3>
+              <span>Kitchen Remodeling</span>
+            </div>
+            <span class="project-card__arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </div>
+          <div class="project-card__media"><img class="cover" src="assets/img/kitchen-white.jpg" alt="Remodeled white kitchen with stainless appliances"></div>
+        </article>
+
+        <article class="project-card project-card--tall" data-reveal data-category="commercial">
+          <div class="project-card__head">
+            <div>
+              <h3>Restaurant Build-Out</h3>
+              <span>Commercial Renovation</span>
+            </div>
+            <span class="project-card__arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </div>
+          <div class="project-card__media"><img class="cover" src="assets/img/restaurant.jpg" alt="Restaurant interior build-out with custom woodwork and booths"></div>
+        </article>
+
+        <article class="project-card project-card--tall" data-reveal data-category="commercial">
+          <div class="project-card__head">
+            <div>
+              <h3>Condominium Complex</h3>
+              <span>Commercial Construction</span>
+            </div>
+            <span class="project-card__arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </div>
+          <div class="project-card__media"><img class="cover" src="assets/img/condominium.jpg" alt="Condominium complex exterior with landscaped courtyard"></div>
+        </article>
+
+        <article class="project-card" data-reveal data-category="bathroom residential">
+          <div class="project-card__head">
+            <div>
+              <h3>Spa Oasis Bathroom</h3>
+              <span>Bathroom Renovation</span>
+            </div>
+            <span class="project-card__arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </div>
+          <div class="project-card__media"><img class="cover" src="assets/img/bathroom.jpg" alt="Spa-style bathroom renovation with freestanding tub"></div>
+        </article>
+
+        <article class="project-card" data-reveal data-category="carpentry commercial">
+          <div class="project-card__head">
+            <div>
+              <h3>Café Interior Finish</h3>
+              <span>Interior Carpentry</span>
+            </div>
+            <span class="project-card__arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </div>
+          <div class="project-card__media"><img class="cover" src="assets/img/cafe.jpg" alt="Café interior finish with warm wood detailing"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHO WE ARE ============ -->
+  <section class="about" id="about">
+    <div class="container about__grid">
+      <div class="about__left" data-reveal>
+        <span class="eyebrow">Who we are</span>
+        <h2 class="section-title">Creating spaces designed to build and transform communities.</h2>
+        <a href="#contact" class="btn btn--accent">Get Started</a>
+      </div>
+      <div class="about__right" data-reveal style="--reveal-delay:.12s">
+        <div class="about__team"><img class="cover" src="assets/img/team.jpg" alt="Southern Shore Builders professionals reviewing a construction site"></div>
+        <p>Founded by Wilson Primo, a Brazilian entrepreneur with over 25 years of experience in carpentry and renovations, Southern Shore Builders is a specialized company with over 15 years of operation in the USA, delivering exceptional results in construction, maintenance, and renovations for commercial and residential spaces.</p>
+      </div>
+    </div>
+    <div class="container">
+      <figure class="about__video" data-reveal>
+        <div class="about__video-ph"><img class="cover cover--top" src="assets/img/blueprint.jpg" alt="Builder reviewing project blueprints"></div>
+        <button class="about__play" aria-label="Play video">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="reviews" id="reviews">
+    <div class="container reviews__grid">
+      <div class="reviews__left" data-reveal>
+        <span class="eyebrow">What our clients say</span>
+        <h2 class="section-title">Stories and feedback from our clients.</h2>
+        <a href="#contact" class="btn btn--dark">Write a Review</a>
+      </div>
+      <div class="reviews__list" data-reveal-stagger>
+        <!-- Depoimentos placeholder: substituir por avaliações reais de clientes -->
+        <article class="review-card" data-reveal>
+          <header class="review-card__head">
+            <span class="review-card__avatar" aria-hidden="true">SS</span>
+            <div>
+              <strong>Client Name</strong>
+              <span>Homeowner &middot; Kitchen Remodel</span>
+            </div>
+            <span class="review-card__score">★ 5.0</span>
+          </header>
+          <p>“Southern Shore Builders transformed our kitchen into a modern, functional space. The team was attentive and precise throughout the process, with beautiful, practical results.”</p>
+        </article>
+        <article class="review-card" data-reveal>
+          <header class="review-card__head">
+            <span class="review-card__avatar" aria-hidden="true">SS</span>
+            <div>
+              <strong>Client Name</strong>
+              <span>Business Owner &middot; Commercial Renovation</span>
+            </div>
+            <span class="review-card__score">★ 5.0</span>
+          </header>
+          <p>“They completely revamped our restaurant. The crew captured our vision perfectly, stayed on budget and delivered on schedule. The new space impresses customers every day.”</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER / CONTACT ============ -->
+  <footer class="footer" id="contact">
+    <div class="container footer__grid">
+      <a href="#top" class="logo logo--footer" aria-label="Southern Shore Builders">
+        <img class="logo__img logo__img--footer" src="assets/logo-color-white.svg" alt="Southern Shore Builders">
+      </a>
+      <p class="footer__blurb">Send us a message. One of our staff will review it and respond within 48 hours. We deliver excellence in carpentry, construction and remodeling for commercial and residential spaces.</p>
+      <div class="footer__signup">
+        <span class="footer__signup-label">Request a Quote</span>
+        <form class="signup" id="signupForm" novalidate>
+          <input type="email" name="email" placeholder="Your Email Address" required aria-label="Your email address">
+          <button type="submit" aria-label="Send">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </form>
+        <p class="signup__feedback" id="signupFeedback" role="status"></p>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <div class="footer__social">
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></svg></a>
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.6V3.9c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.7v8h3Z"/></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.5 3.5A1.5 1.5 0 1 1 3 5a1.5 1.5 0 0 1 1.5-1.5ZM3 8h3v13H3V8Zm6 0h2.8v1.8h.1A3.1 3.1 0 0 1 14.7 8c3 0 3.8 2 3.8 4.7V21h-3v-7c0-1.7-.3-2.8-1.8-2.8S12 12.4 12 14v7H9V8Z"/></svg></a>
+        <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8c1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8ZM10 15.5v-7l6 3.5-6 3.5Z"/></svg></a>
+      </div>
+      <p class="footer__copy">&copy; <span id="year"></span> Southern Shore Builders. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
